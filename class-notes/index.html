@@ -166,6 +166,9 @@ const NEWWORDS={ zh:"新字（依實用度）", en:"Newest words — most useful
 ]};
 const VOCAB=[
   NEWWORDS,
+  { zh:"節慶、習俗與過年", en:"Festivals, customs & Lunar New Year", sub:"Rosie class — how different cultures celebrate: New Year, Diwali, Christmas, temple customs & family gatherings.", w:[
+    ["新年","xīnnián","New Year"],["農曆","nónglì","lunar (lunisolar) calendar"],["過年","guònián","to celebrate Lunar New Year"],["過節","guò jié","to celebrate a holiday"],["除夕","chúxī","Lunar New Year's Eve"],["親戚","qīnqī","relative; family member"],["習俗","xísú","custom; tradition"],["拜拜","bàibai","to pray / make offerings"],["點香","diǎn xiāng","to light incense"],["燒金紙","shāo jīnzhǐ","to burn joss paper"],["線上拜拜","xiànshàng bàibai","to pray / make offerings online"],["禮物","lǐwù","gift; present"],["寄","jì","to send by mail"],["收到","shōudào","to receive"],["卡片","kǎpiàn","card"],["相信","xiāngxìn","to believe; trust"],["裝飾","zhuāngshì","to decorate; decoration"],["用","yòng","to use; with / by means of"],["聚","jù","to gather"],["聚在一起","jù zài yìqǐ","to get together"],["前一天","qián yì tiān","the day before"],["這幾年","zhè jǐ nián","in recent years"],["料理","liàolǐ","dish; cuisine"],["很膩","hěn nì","to get tired of (sth from too much)"],["流行","liúxíng","to be popular; in fashion"],["線上","xiànshàng","online"],["線上家教","xiànshàng jiājiào","online tutor / tutoring"],["沒什麼特別","méi shénme tèbié","nothing special"],["跟…有關","gēn…yǒu guān","to have to do with …"],["基督教","Jīdūjiào","Christianity"],["排燈節","Páidēngjié","Diwali; Festival of Lights"],["娃娃","wáwa","doll"],["玩具","wánjù","toy"],["敬仰","jìngyǎng","to admire; hold in high regard"],["最後","zuìhòu","finally; in the end"],["嚴重","yánzhòng","serious; severe"],["空氣污染","kōngqì wūrǎn","air pollution"],["放煙火","fàng yānhuǒ","to set off fireworks"],["放煙花","fàng yānhuā","to set off fireworks (variant)"],["打麻將","dǎ májiàng","to play mahjong"],["賭錢","dǔ qián","to gamble for money"],["贏","yíng","to win"],["輸","shū","to lose"],["頑皮","wánpí","mischievous; naughty"],
+  ]},
   { zh:"股票、時事與對話", en:"Stocks, news & conversation", sub:"Conversation class — markets, current events, messaging & making choices.", w:[
     ["股票","gǔpiào","stock; shares"],["漲","zhǎng","to rise (in price)"],["跌","diē","to drop / fall (in price)"],["跌倒","diēdǎo","to fall over; trip"],["後果","hòuguǒ","consequence"],["理由","lǐyóu","reason; justification"],["人選","rénxuǎn","candidate; the person picked"],["間諜","jiàndié","spy"],["語音訊息","yǔyīn xùnxí","voice message"],["視訊","shìxùn","video call; FaceTime"],["打工度假","dǎgōng dùjià","working holiday"],
   ]},
@@ -339,6 +342,15 @@ const VOCAB=[
   ]},
 ];
 const STRUCT=[
+  { zh:"節慶句型 This class (過節與習俗)", items:[
+    {p:'（你通常）怎麼 <b>過</b> + 節日 ？', g:"how do you celebrate X? — 過 + a holiday means to spend / celebrate it", ex:['你通常怎麼<b>過</b>聖誕節？','我們家<b>過</b>年會一起吃飯']},
+    {p:'<b>前一天</b> … ，（隔天／然後）…', g:"tell it in order: anchor with 前一天 (the day before), then move on with 隔天 / 然後", ex:['過年的<b>前一天</b>，我們聚在一起吃飯，<b>隔天</b>去拜拜']},
+    {p:'<b>除了</b> … ，（你們）<b>還</b> … ？', g:"besides X, what else? — name what you know with 除了, ask the rest with 還", ex:['<b>除了</b>吃飯，你們<b>還</b>會做什麼？']},
+    {p:'<b>有的人</b> … ，<b>有的人</b> …', g:"repeat 有的人 to contrast what different people do", ex:['<b>有的人</b>會放煙火，<b>有的人</b>只看別人放']},
+    {p:'（這個）… <b>跟</b> … <b>有關</b>', g:"X has to do with Y — put the thing you're describing first", ex:['這個節日<b>跟</b>燈<b>有關</b>']},
+    {p:'<b>用</b> + 工具/材料 + V', g:"do sth with / using — 用 goes before the thing, then the verb", ex:['我們<b>用</b>燈裝飾家裡']},
+    {p:'<b>寄</b> … <b>給</b> … ，（他）<b>收到</b>了', g:"send & receive: 寄 to mail, 給 marks the recipient, 收到 to receive", ex:['我<b>寄</b>了一張卡片<b>給</b>他，他昨天<b>收到</b>了']},
+  ]},
   { zh:"個性與溝通 句型 (人情味)", items:[
     {p:'<b>相較</b> A ，B <b>比較</b> … ／ <b>相較之下</b> …', g:"compared with A, B is more … ; by comparison …", ex:['<b>相較</b>台灣，印度<b>比較</b>直接','<b>相較之下</b>，美國的溝通比較有效率']},
     {p:'<b>尤其</b>（是）…', g:"especially / particularly", ex:['我喜歡台灣，<b>尤其</b>是這裡的人情味']},
@@ -503,6 +515,12 @@ const STRUCT=[
   ]},
 ];
 const PAIRS=[
+  {a:["過年","guònián","celebrate Lunar New Year"],b:["過節","guò jié","celebrate a holiday"],note:"節慶: 過年 = specifically celebrating Lunar New Year; 過節 = celebrating any holiday/festival. 過 + holiday = to spend/celebrate it."},
+  {a:["寄","jì","to send by mail"],b:["送","sòng","to give / deliver in person"],note:"節慶: 寄 = post it, it travels (寄卡片給他); 送 = hand it over or give a gift in person (送你一個禮物)."},
+  {a:["裝飾","zhuāngshì","to decorate (add ornaments)"],b:["佈置","bùzhì","to set up / arrange (a space)"],note:"節慶: 裝飾 = add decorations (用燈裝飾); 佈置 = lay out / arrange a whole space (佈置房間). Often done together."},
+  {a:["農曆","nónglì","lunar calendar"],b:["國曆","guólì","Gregorian (solar) calendar"],note:"節慶: 農曆 = traditional lunisolar calendar (festivals follow it); 國曆 / 陽曆 = the everyday solar calendar."},
+  {a:["贏","yíng","to win"],b:["輸","shū","to lose"],note:"節慶·麻將: opposites — 贏 = win; 輸 = lose (打麻將有時候贏，大部分輸)."},
+  {a:["很膩","hěn nì","sick of sth (too much of it)"],b:["無聊","wúliáo","bored (nothing to do)"],note:"節慶: 膩 = fed up because it repeats too much (每天吃一樣的會膩); 無聊 = bored for lack of anything interesting."},
   {a:["漲","zhǎng","to rise (in price)"],b:["跌","diē","to fall (in price)"],note:"股票: 漲 = price goes up (股票漲了); 跌 = price goes down (股票跌了)."},
   {a:["理由","lǐyóu","reason / justification"],b:["原因","yuányīn","cause / reason"],note:"時事: 理由 = the reason you give to justify sth (他的理由是…); 原因 = the underlying cause (塞車的原因)."},
   {a:["跌","diē","to drop (price / value)"],b:["跌倒","diēdǎo","to fall over (a person)"],note:"股票: 跌 = a value falls; 跌倒 = a person trips and falls — same 跌, different use."},
@@ -647,6 +665,7 @@ const dots=f=>`<span class="freq">${[1,2,3].map(i=>`<i class="${i<=f?'on':''}"><
 const PRIO={
 "股票":3,"漲":3,"跌":3,"後果":3,"理由":3,"跌倒":3,"視訊":3,"人選":2,"語音訊息":2,"間諜":2,
 "早起":3,"賴床":3,"聚餐":3,"安排":3,"颱風":3,"必須":3,"晚到":2,"年末":2,"西邊":2,"西部":2,"先去":2,"佈置":2,"必需品":2,"瘋子":2,"瘋狂":2,"回家作業":2,
+"新年":3,"農曆":3,"過年":3,"過節":3,"親戚":3,"習俗":3,"拜拜":3,"禮物":3,"寄":3,"收到":3,"卡片":3,"相信":3,"裝飾":3,"用":3,"聚":3,"前一天":3,"這幾年":3,"料理":3,"流行":3,"最後":3,"嚴重":3,"除夕":2,"空氣污染":2,"放煙火":2,"很膩":2,"基督教":2,"娃娃":2,"玩具":2,"打麻將":2,"贏":2,"輸":2,"線上":2,"線上家教":2,"沒什麼特別":2,"頑皮":2,"聚在一起":2,"排燈節":1,"敬仰":1,"點香":1,"燒金紙":1,"線上拜拜":1,"賭錢":1,"放煙花":1,
 "個性":3,"人情味":3,"效率":3,"原因":3,"尤其":3,"常見":3,"忽略":3,"維持":3,"分手":3,"申請":3,"護照":3,"情形":3,"半年":3,"冷淡":3,"直來直往":3,"相較之下":3,"相較":3,"群組":3,"流程":3,"來往":3,"和好":3,"修復":3,"彈性":3,"不理":3,"客套":2,"界線感":2,"欠人情":2,"慢熟":2,"居留證":2,"秀":2,
 "通知":3,"評價":3,"照片":3,"迷因":3,"抖音":3,"政治":3,"選舉":3,"底線":3,"怪":3,"提前":3,"前陣子":3,"又":3,"偷":3,"辦公室":3,"睡衣":3,"廚師":3,"程式":3,"生活模式":2,"遠距離戀愛":2,"照騙":2,"調酒":2,"雞尾酒":2,"表演者":2,"喜劇人":2,"末班車":2,"遇過":2,"好看很多":2,
 "培養":3,"技能":3,"能力":3,"領域":3,"如何":3,"探索":3,"自律":3,"擁有":3,"事業":3,"平衡":3,"代表":3,"自由":3,"發現":3,"擔心":3,"掌握":3,"控制":3,"建議":3,"聰明":3,"投資":3,"注意":3,"實現":3,"認真":3,"賺錢":3,"建立":3,"家庭":3,"太太":3,"躺":3,"一整天":3,"隨意":2,"特質":3,"攝影":2,"宜居":2,"州":2,"環島":2,"重病":2,"戰爭":2,"世界末日":2,
@@ -690,6 +709,7 @@ function vRow(w){const p=prio(w);return `<div class="v-row" data-p="${p}">${dots
 const CLASSMAP={
 "股票、時事與對話":"c1114",
 "作息、行程與安排":"c1112",
+"節慶、習俗與過年":"c1111",
 "個性與台灣人情味":"c1110",
 "社群、娛樂與生活":"c1108",
 "未來與理想生活":"c1104",
@@ -725,6 +745,7 @@ const CLASSMAP={
 const CLASSES=[
  {id:"c1114",date:"2026-11-14",t:"股票、時事與對話",en:"Stocks, news & conversation"},
  {id:"c1112",date:"2026-11-12",t:"作息、行程與安排",en:"Routine, schedule & plans"},
+ {id:"c1111",date:"2026-11-11",t:"節慶、習俗與過年",en:"Festivals, customs & Lunar New Year"},
  {id:"c1110",date:"2026-11-10",t:"個性與台灣人情味",en:"Personality & Taiwan's human touch"},
  {id:"c1108",date:"2026-11-08",t:"社群、娛樂與生活",en:"Social media, entertainment & life"},
  {id:"c1104",date:"2026-11-04",t:"未來與理想生活",en:"The future & your ideal life"},
