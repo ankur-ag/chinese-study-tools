@@ -166,6 +166,9 @@ const NEWWORDS={ zh:"新字（依實用度）", en:"Newest words — most useful
 ]};
 const VOCAB=[
   NEWWORDS,
+  { zh:"家庭與家庭關係", en:"Family & family relationships", sub:"Conversation class — the ideal family, closeness, personality, parenting, discipline vs freedom, allowance & values. (A dense one.)", w:[
+    ["家庭","jiātíng","family; household"],["家庭關係","jiātíng guānxì","family relationships"],["理想","lǐxiǎng","ideal"],["溫暖","wēnnuǎn","warm"],["令人","lìng rén","to make one (feel) …"],["令","lìng","to make; cause"],["安心","ānxīn","to feel at ease; reassured"],["安全感","ānquángǎn","sense of security"],["心事","xīnshì","worries; what's on one's mind"],["聊心事","liáo xīnshì","to talk about what's on one's mind"],["關係","guānxì","relationship"],["分別","fēnbié","separately; respectively"],["離","lí","(distance) from"],["像","xiàng","to resemble; be like"],["長得","zhǎng de","to look (in appearance)"],["個性","gèxìng","personality; character"],["企圖心","qìtúxīn","ambition; drive"],["之間","zhījiān","between; among"],["無話不談","wú huà bù tán","to talk about everything (hold nothing back)"],["開明","kāimíng","open-minded"],["理解","lǐjiě","to understand (another's view)"],["各自","gèzì","each (on their own)"],["成長","chéngzhǎng","to grow up; growth"],["過程","guòchéng","process; course"],["責任","zérèn","responsibility"],["觀察","guānchá","to observe"],["擅長","shàncháng","to be good at"],["並且","bìngqiě","and; moreover"],["支持","zhīchí","to support"],["嚴格","yángé","strict"],["管教","guǎnjiào","to discipline; parenting"],["自由","zìyóu","freedom; free"],["聽話","tīnghuà","obedient; to behave"],["處理","chǔlǐ","to handle; deal with"],["尊重","zūnzhòng","to respect"],["選擇","xuǎnzé","choice; to choose"],["交友","jiāoyǒu","making friends; socializing"],["穿著","chuānzhuó","clothing; attire"],["職業","zhíyè","occupation; profession"],["零用錢","língyòngqián","pocket money; allowance"],["透過","tòuguò","through; by means of"],["家事","jiāshì","housework"],["做家事","zuò jiāshì","to do housework"],["賺取","zhuànqǔ","to earn (through effort)"],["養","yǎng","to raise; bring up"],["具備","jùbèi","to have; possess (conditions)"],["條件","tiáojiàn","condition; requirement"],["經濟","jīngjì","economy; financial"],["經濟能力","jīngjì nénglì","financial means"],["才藝","cáiyì","talent; artistic skill"],["補習班","bǔxíbān","cram school; after-school class"],["平板電腦","píngbǎn diànnǎo","tablet (computer)"],["平板","píngbǎn","tablet"],["沉迷","chénmí","to be addicted/obsessed"],["電玩","diànwán","video games"],["限制","xiànzhì","to limit; restrict"],["夫妻","fūqī","married couple; husband and wife"],["分配","fēnpèi","to allocate; divide up"],["育兒","yù'ér","childcare; raising children"],["價值觀","jiàzhíguān","values"],
+  ]},
   { zh:"節慶、習俗與過年", en:"Festivals, customs & Lunar New Year", sub:"Rosie class — how different cultures celebrate: New Year, Diwali, Christmas, temple customs & family gatherings.", w:[
     ["新年","xīnnián","New Year"],["農曆","nónglì","lunar (lunisolar) calendar"],["過年","guònián","to celebrate Lunar New Year"],["過節","guò jié","to celebrate a holiday"],["除夕","chúxī","Lunar New Year's Eve"],["親戚","qīnqī","relative; family member"],["習俗","xísú","custom; tradition"],["拜拜","bàibai","to pray / make offerings"],["點香","diǎn xiāng","to light incense"],["燒金紙","shāo jīnzhǐ","to burn joss paper"],["線上拜拜","xiànshàng bàibai","to pray / make offerings online"],["禮物","lǐwù","gift; present"],["寄","jì","to send by mail"],["收到","shōudào","to receive"],["卡片","kǎpiàn","card"],["相信","xiāngxìn","to believe; trust"],["裝飾","zhuāngshì","to decorate; decoration"],["用","yòng","to use; with / by means of"],["聚","jù","to gather"],["聚在一起","jù zài yìqǐ","to get together"],["前一天","qián yì tiān","the day before"],["這幾年","zhè jǐ nián","in recent years"],["料理","liàolǐ","dish; cuisine"],["很膩","hěn nì","to get tired of (sth from too much)"],["流行","liúxíng","to be popular; in fashion"],["線上","xiànshàng","online"],["線上家教","xiànshàng jiājiào","online tutor / tutoring"],["沒什麼特別","méi shénme tèbié","nothing special"],["跟…有關","gēn…yǒu guān","to have to do with …"],["基督教","Jīdūjiào","Christianity"],["排燈節","Páidēngjié","Diwali; Festival of Lights"],["娃娃","wáwa","doll"],["玩具","wánjù","toy"],["敬仰","jìngyǎng","to admire; hold in high regard"],["最後","zuìhòu","finally; in the end"],["嚴重","yánzhòng","serious; severe"],["空氣污染","kōngqì wūrǎn","air pollution"],["放煙火","fàng yānhuǒ","to set off fireworks"],["放煙花","fàng yānhuā","to set off fireworks (variant)"],["打麻將","dǎ májiàng","to play mahjong"],["賭錢","dǔ qián","to gamble for money"],["贏","yíng","to win"],["輸","shū","to lose"],["頑皮","wánpí","mischievous; naughty"],
   ]},
@@ -342,6 +345,14 @@ const VOCAB=[
   ]},
 ];
 const STRUCT=[
+  { zh:"家庭句型 This class (家庭關係)", items:[
+    {p:'A <b>離</b> B 很近／很遠', g:"A is close to / far from B — 離 marks the gap between two places", ex:['我<b>離</b>我的家人太遠了','我家<b>離</b>公司很近']},
+    {p:'<b>令人</b> + 感受', g:"makes one feel … — a formal 讓人; follow with a feeling", ex:['理想的家庭很<b>令人</b>安心','這個消息<b>令人</b>難過']},
+    {p:'A 跟 B <b>無話不談</b>', g:"A and B talk about everything (hold nothing back)", ex:['我跟我姐姐<b>無話不談</b>']},
+    {p:'<b>長得</b>像 … ／ 個性像 …', g:"長得像 = look like (appearance); 個性像 = be like in personality — don't mix them up", ex:['我<b>長得</b>像媽媽，但個性像爸爸']},
+    {p:'<b>透過</b> + 方法 + 來 + V', g:"by means of X, do Y — 透過 introduces the method", ex:['孩子<b>透過</b>做家事<b>來</b>賺取零用錢']},
+    {p:'… ，<b>並且</b> …', g:"and moreover / and also — links two things you do (more formal than 而且)", ex:['觀察他們擅長的事，<b>並且</b>永遠支持他們']},
+  ]},
   { zh:"節慶句型 This class (過節與習俗)", items:[
     {p:'（你通常）怎麼 <b>過</b> + 節日 ？', g:"how do you celebrate X? — 過 + a holiday means to spend / celebrate it", ex:['你通常怎麼<b>過</b>聖誕節？','我們家<b>過</b>年會一起吃飯']},
     {p:'<b>前一天</b> … ，（隔天／然後）…', g:"tell it in order: anchor with 前一天 (the day before), then move on with 隔天 / 然後", ex:['過年的<b>前一天</b>，我們聚在一起吃飯，<b>隔天</b>去拜拜']},
@@ -515,6 +526,13 @@ const STRUCT=[
   ]},
 ];
 const PAIRS=[
+  {a:["擅長","shàncháng","to be good at"],b:["善良","shànliáng","kind; good-hearted"],note:"家庭: near-homophones! 擅長 = skilled at sth (他很擅長畫畫); 善良 = a kind nature (他是個善良的人). Both start shàn-."},
+  {a:["理想","lǐxiǎng","ideal"],b:["理解","lǐjiě","to understand (another's view)"],note:"家庭: share 理. 理想 = an ideal / ideal (理想的家庭); 理解 = to understand or empathize (理解孩子的想法)."},
+  {a:["開明","kāimíng","open-minded"],b:["聰明","cōngmíng","smart; clever"],note:"家庭: both end -míng and describe people. 開明 = open-minded, liberal (開明的父母); 聰明 = intelligent."},
+  {a:["管教","guǎnjiào","to discipline / parent"],b:["教育","jiàoyù","to educate; education"],note:"家庭: share 教. 管教 = disciplining a child's behavior (管教孩子); 教育 = education / to educate (broader)."},
+  {a:["自由","zìyóu","freedom; free"],b:["自在","zìzài","at ease; carefree"],note:"家庭: share 自. 自由 = freedom to choose (給孩子自由); 自在 = feeling relaxed/comfortable (在家很自在)."},
+  {a:["沉迷","chénmí","to be addicted/obsessed"],b:["成癮","chéngyǐn","to become addicted; addictive"],note:"家庭: 沉迷 = lost in sth, can't pull away (沉迷手機); 成癮 = clinically addicted (遊戲成癮). Similar, 成癮 is stronger."},
+  {a:["零用錢","língyòngqián","allowance; pocket money"],b:["薪水","xīnshuǐ","salary; wages"],note:"家庭: both money you receive. 零用錢 = allowance given to a child; 薪水 = pay earned from a job."},
   {a:["過年","guònián","celebrate Lunar New Year"],b:["過節","guò jié","celebrate a holiday"],note:"節慶: 過年 = specifically celebrating Lunar New Year; 過節 = celebrating any holiday/festival. 過 + holiday = to spend/celebrate it."},
   {a:["寄","jì","to send by mail"],b:["送","sòng","to give / deliver in person"],note:"節慶: 寄 = post it, it travels (寄卡片給他); 送 = hand it over or give a gift in person (送你一個禮物)."},
   {a:["裝飾","zhuāngshì","to decorate (add ornaments)"],b:["佈置","bùzhì","to set up / arrange (a space)"],note:"節慶: 裝飾 = add decorations (用燈裝飾); 佈置 = lay out / arrange a whole space (佈置房間). Often done together."},
@@ -663,6 +681,7 @@ const BOOK={
 const slot=t=>t.replace(/<s>(.*?)<\/s>/g,'<i class="slot">$1</i>');
 const dots=f=>`<span class="freq">${[1,2,3].map(i=>`<i class="${i<=f?'on':''}"></i>`).join('')}</span>`;
 const PRIO={
+"家庭":3,"理想":3,"溫暖":3,"關係":3,"個性":3,"像":3,"自由":3,"責任":3,"支持":3,"尊重":3,"選擇":3,"處理":3,"經濟":3,"限制":3,"條件":3,"透過":3,"分別":3,"之間":3,"安心":3,"嚴格":3,"開明":3,"並且":3,"觀察":3,"養":3,"夫妻":3,"職業":3,"過程":3,"成長":3,"穿著":3,"家事":3,"做家事":3,"價值觀":3,"理解":3,"聽話":3,"令人":2,"令":2,"安全感":2,"心事":2,"聊心事":2,"長得":2,"企圖心":2,"無話不談":2,"各自":2,"擅長":2,"管教":2,"交友":2,"零用錢":2,"具備":2,"才藝":2,"補習班":2,"平板電腦":2,"平板":2,"沉迷":2,"電玩":2,"分配":2,"育兒":2,"賺取":2,"經濟能力":2,"家庭關係":2,
 "股票":3,"漲":3,"跌":3,"後果":3,"理由":3,"跌倒":3,"視訊":3,"人選":2,"語音訊息":2,"間諜":2,
 "早起":3,"賴床":3,"聚餐":3,"安排":3,"颱風":3,"必須":3,"晚到":2,"年末":2,"西邊":2,"西部":2,"先去":2,"佈置":2,"必需品":2,"瘋子":2,"瘋狂":2,"回家作業":2,
 "新年":3,"農曆":3,"過年":3,"過節":3,"親戚":3,"習俗":3,"拜拜":3,"禮物":3,"寄":3,"收到":3,"卡片":3,"相信":3,"裝飾":3,"用":3,"聚":3,"前一天":3,"這幾年":3,"料理":3,"流行":3,"最後":3,"嚴重":3,"除夕":2,"空氣污染":2,"放煙火":2,"很膩":2,"基督教":2,"娃娃":2,"玩具":2,"打麻將":2,"贏":2,"輸":2,"線上":2,"線上家教":2,"沒什麼特別":2,"頑皮":2,"聚在一起":2,"排燈節":1,"敬仰":1,"點香":1,"燒金紙":1,"線上拜拜":1,"賭錢":1,"放煙花":1,
@@ -707,6 +726,7 @@ function ctlHTML(zh){
 function fillControls(){document.querySelectorAll('#vocab .wctl').forEach(c=>{c.innerHTML=ctlHTML(c.dataset.zh);});}
 function vRow(w){const p=prio(w);return `<div class="v-row" data-p="${p}">${dots(p)}<span class="v-zh">${w[0]}</span><span class="v-py">${w[1]}</span><span class="v-en">${w[2]}</span><span class="wctl" data-zh="${w[0]}">${ctlHTML(w[0])}</span></div>`;}
 const CLASSMAP={
+"家庭與家庭關係":"c1120",
 "股票、時事與對話":"c1114",
 "作息、行程與安排":"c1112",
 "節慶、習俗與過年":"c1111",
@@ -743,6 +763,7 @@ const CLASSMAP={
 "租房與居家":"crent","潛水與運動":"crent","地方與旅行":"crent"
 };
 const CLASSES=[
+ {id:"c1120",date:"2026-11-20",t:"家庭與家庭關係",en:"Family & family relationships"},
  {id:"c1114",date:"2026-11-14",t:"股票、時事與對話",en:"Stocks, news & conversation"},
  {id:"c1112",date:"2026-11-12",t:"作息、行程與安排",en:"Routine, schedule & plans"},
  {id:"c1111",date:"2026-11-11",t:"節慶、習俗與過年",en:"Festivals, customs & Lunar New Year"},
