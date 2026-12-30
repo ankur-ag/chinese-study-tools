@@ -145,6 +145,7 @@
     <button class="toggle" id="pyBtn" aria-pressed="false"><span class="dot"></span>No pinyin</button>
     <button class="toggle" id="coreBtn" aria-pressed="false"><span class="dot"></span>Core first</button>
     <button class="toggle" id="onlyBtn" aria-pressed="false"><span class="dot"></span>★ only</button>
+    <button class="toggle" id="hideActiveBtn" aria-pressed="false"><span class="dot"></span>Hide studied</button>
     <button class="toggle" id="classBtn" aria-pressed="true"><span class="dot"></span>By class</button>
   </div>
 </div>
@@ -905,6 +906,8 @@ pyBtn.addEventListener('click',()=>{const on=pyBtn.getAttribute('aria-pressed')=
 const coreBtn=document.getElementById('coreBtn'),onlyBtn=document.getElementById('onlyBtn');
 coreBtn.addEventListener('click',()=>{const on=coreBtn.getAttribute('aria-pressed')==='true';coreBtn.setAttribute('aria-pressed',String(!on));renderVocab(!on);applySearch();});
 onlyBtn.addEventListener('click',()=>{const on=onlyBtn.getAttribute('aria-pressed')==='true';onlyBtn.setAttribute('aria-pressed',String(!on));document.body.classList.toggle('coreonly',!on);applySearch();});
+const hideActiveBtn=document.getElementById('hideActiveBtn');
+hideActiveBtn.addEventListener('click',()=>{const on=hideActiveBtn.getAttribute('aria-pressed')==='true';hideActiveBtn.setAttribute('aria-pressed',String(!on));document.body.classList.toggle('hideactive',!on);applySearch();});
 const classBtn=document.getElementById('classBtn');
 classBtn.addEventListener('click',()=>{const on=classBtn.getAttribute('aria-pressed')==='true';byClass=!on;classBtn.setAttribute('aria-pressed',String(byClass));const core=coreBtn.getAttribute('aria-pressed')==='true';renderVocab(core);applySearch();});
 document.addEventListener('click',e=>{const t=e.target.closest('.v-en,.g-gloss,.fn,.pair-note,.v-py');if(t&&(document.body.classList.contains('test')||document.body.classList.contains('nopy')))t.classList.toggle('revealed');});
@@ -917,6 +920,7 @@ function applySearch(){
     sec.querySelectorAll('.v-row,.g-card,.pair,.card').forEach(item=>{
       let hit=!q||item.textContent.toLowerCase().includes(q);
       if(hit&&document.body.classList.contains('coreonly')){const p=item.getAttribute('data-p');if(p&&p!=='3')hit=false;}
+      if(hit&&document.body.classList.contains('hideactive')&&item.querySelector('.wstat.active'))hit=false;
       item.style.display=hit?'':'none';if(hit)any=true;
     });
     sec.style.display=any?'':'none';
@@ -978,6 +982,7 @@ document.getElementById('vocab').addEventListener('click',async e=>{
   try{const d=await fetch('/api/cards',{cache:'no-store'}).then(r=>r.json());STAT.cards=d.cards||{};STAT.preply=d.preply||{};}catch(e){}
   try{const w=await fetch('/api/want',{cache:'no-store'}).then(r=>r.json());STAT.wants=w.wants||{};}catch(e){}
   fillControls();
+  applySearch();
 })();
 </script>
 </body>
